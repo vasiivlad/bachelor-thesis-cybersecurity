@@ -1,5 +1,6 @@
-# PDF versions
+# Full texts
 
-Direct PDF links for the sources are in [SOURCES.md](../SOURCES.md). Not all publishers allow their PDFs to be redistributed in a public GitHub repository, so I am keeping links to the original copies rather than uploading restricted files here.
+- [Hu, Kuhn and Yaga (2017)](NIST.SP.800-192.pdf). National Institute of Standards and Technology, Special Publication 800-192. [Original PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-192.pdf). The publication includes the NIST reuse notice.
+- [Saito and Rehmsmeier (2015)](Saito-Rehmsmeier-2015.pdf). PLOS ONE 10(3), e0118432. [Original article](https://doi.org/10.1371/journal.pone.0118432), Creative Commons Attribution licence as stated in the paper.
 
-The Khraisat (2019) and Albshaier (2024) articles are open access under CC BY 4.0. Other papers may have different conditions.
+Both PDFs are unchanged. See the [complete index](../SOURCES.md) for publication links.

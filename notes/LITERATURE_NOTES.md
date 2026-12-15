@@ -1,53 +1,67 @@
-# Literature notes
+# Literature survey
 
-These are my first notes based on the papers' abstracts and the material available online. I still need to read some of them in more detail once I decide on the topic.
+## What counts as a successful comparison?
 
-## Network intrusion detection
+A report with twenty alerts can describe one problem twenty times. A shorter report can cover more distinct problems. To compare automated and manual penetration testing, the study needs a shared definition of a case, a reference decision and an explicit rule for counting duplicates.
 
-### Khraisat et al. (2019) — `khraisat2019survey`
-This paper explains different intrusion detection systems, mainly signature-based and anomaly-based detection. It also discusses common datasets and some of the challenges these systems face.
+This is a focused narrative survey. It includes comparative studies, work on how web applications represent policy, two OWASP references and research on evaluation metrics. The papers address different populations and tasks, so pooling their raw counts would be misleading.
 
-**How I could use it:** As background for explaining what intrusion detection is and why machine learning is used in this area. Since the paper is from 2019, I would also need more recent sources for specific models.
+## Evidence on manual and automated approaches
 
-### Ring et al. (2019) — `ring2019survey`
-The authors compare datasets used for network intrusion detection and describe properties that matter when choosing a dataset, such as the type of traffic and the way it was collected.
+### Austin, Holmgreen and Williams (2013) — `austin2013comparison`
 
-**How I could use it:** If I build and test an intrusion detection model, I need to explain why I selected a particular dataset. This paper could help with that part of the methodology.
+The authors compared four approaches across three electronic health record systems. Systematic manual testing identified the most design flaws, while automated penetration testing had the highest yield per hour. The paper also distinguishes static analysis from automated penetration testing. See the abstract and section 6.
 
-### Sharafaldin et al. (2018) — `sharafaldin2018dataset`
-This paper introduces the CICIDS2017 dataset, which includes normal network traffic and several types of attacks. It also describes the network setup and the features extracted from traffic.
+**Use.** Keep coverage and effort as separate outcomes. Record whether manual work followed a defined plan or was exploratory. Count confirmed issues common to both methods as well as those unique to each. The results describe older systems and several kinds of flaws, so they cannot settle the access-control question for current web applications.
 
-**How I could use it:** CICIDS2017 could be the dataset for a practical experiment. I would use the paper when describing the data and the attack categories, and then check whether the dataset has any known limitations.
+### Qadir et al. (2025) — `qadir2025comparative`
 
-### Sommer and Paxson (2010) — `sommer2010outside`
-This paper discusses why machine learning models that work well in research experiments might still be difficult to use in real networks. It points out problems such as false alarms and the differences between testing and real-world traffic.
+The authors compared four static and five dynamic tools on 75 web applications. Their results vary with the type of analysis and the risk category. They classified findings using the 2021 OWASP categories.
 
-**How I could use it:** For deciding how to evaluate a model. I should not only look at accuracy, but also false positives and how realistic the test is.
+**Use.** Record the tool version, type of analysis and original category before grouping findings. Check the meaning of older category labels when relating them to the 2025 edition. This study compares tools. It cannot provide a matched manual baseline for this project.
 
-## Phishing detection
+### Zhang et al. (2026) — `zhang2026extracting`
 
-### Sahingoz et al. (2019) — `sahingoz2019phishing`
-The paper uses information from URLs and different machine learning methods to distinguish phishing links from legitimate ones.
+The paper examines database access policies that web applications express indirectly through application logic. It treats the policy implicit in an implementation as an object that can be studied in its own right.
 
-**How I could use it:** This could be a starting point if I choose to build a phishing URL detector. I could compare a few models and investigate which URL features are useful.
+**Use.** Separate what an application currently does from what its owner intended. A rule inferred from existing behaviour may describe a mistake accurately. The reference label therefore needs independent policy evidence. The paper concerns database access and does not cover every form of web authorisation.
 
-### Safi and Singh (2023) — `safi2023phishing`
-This review compares different approaches to phishing website detection, including blacklists, visual similarities, machine learning and deep learning. It also looks at datasets used in previous work.
+## Defining the scope and the reference decision
 
-**How I could use it:** To understand which methods already exist and choose a manageable approach for a bachelor's thesis. It would also help me find more specific papers later.
+### Saltzer and Schroeder (1975) — `saltzer1975protection`
 
-## Ransomware detection
+Least privilege asks what authority a task needs. Complete mediation asks whether the system checks the relevant access decision consistently. These principles explain why a valid identity alone cannot establish entitlement.
 
-### Albshaier et al. (2024) — `albshaier2024ransomware`
-This review covers ransomware detection methods, including detecting suspicious behavior before files are seriously affected.
+**Use.** Introduce the distinction between identity and permission in the background chapter. A principle gives a reason to ask a question, but a specific policy must supply the answer for each case.
 
-**How I could use it:** To see whether I could make a small program that detects suspicious file or process behavior. I would first need to find a safe dataset or sample traces.
+### Hu, Kuhn and Yaga (2017) — `hu2017verification`
 
-### Cen et al. (2024) — `cen2024ransomware`
-This survey focuses on early ransomware detection and the difficulties in recognizing ransomware activity in time.
+NIST distinguishes validating the policy itself from assessing whether a mechanism implements it correctly. An internally consistent policy can still misstate the intended rule.
 
-**How I could use it:** It could help me understand what signals are worth monitoring if I choose ransomware as the topic. Getting realistic data for this area may be more difficult.
+**Use.** Keep a rationale and policy version with each reference label. Mark unclear policy as unresolved and report how many cases this excludes. Neither the manual reviewer nor an automated report should define the reference by default.
 
-## Current thoughts
+### OWASP Top 10 (2025) — `owasp2025a01`
 
-Network intrusion detection seems the easiest to turn into a measurable practical project because there are public datasets and clear evaluation metrics. Phishing URL detection is also appealing because the input data is simpler. Ransomware detection sounds interesting, but I need to check the data and difficulty before choosing it.
+The broken access control category groups several failures of permission enforcement. Its broad scope provides vocabulary for explaining why these issues matter.
+
+**Use.** Include a case only if an explicit authorisation decision is at stake. Exclude an identity-only failure or a generic alert without an identifiable access rule. The category ranking cannot estimate the prevalence or detection rate in this sample.
+
+### OWASP ASVS 5.0.0 (2025) — `owasp2025asvs`
+
+Chapter V8 states authorisation requirements in a form that supports consistent classification. A broad category and a verification requirement answer different questions.
+
+**Use.** Store the applicable requirement and its version next to the case identifier. Several cases can concern the same requirement. Conversely, several duplicate alerts can describe a single case. Neither requirement count nor alert count is a reliable substitute for the number of cases.
+
+## Interpreting the results
+
+### Saito and Rehmsmeier (2015) — `saito2015precision`
+
+When positive cases are rare, overall accuracy may conceal missed positives. Precision describes the proportion of reported positives that are correct. Recall describes the proportion of actual positives that a method finds.
+
+**Use.** Publish the counts behind both ratios and the balance of positive and negative cases. A fixed report gives one operating point. A precision-recall curve would require scores at several thresholds. If only reported findings are available, the number of missed cases is unknown and recall cannot be calculated.
+
+## What remains open
+
+The comparative studies motivate measuring both effort and overlap. The policy literature explains why neither method can act as the sole judge. A useful application would show where reports disagree, preserve the evidence for the final decision and help reviewers avoid counting the same problem twice. Whether that changes the number of correct decisions within a fixed review period is an empirical question for the thesis.
+
+[Source collection](../literature/SOURCES.md) and [study design](STUDY_DESIGN.md)

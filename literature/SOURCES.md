@@ -1,18 +1,16 @@
-# Papers collected
+# Research collection
 
-I started with papers about intrusion detection, phishing and ransomware. I haven't chosen the final thesis topic, so some sources may not be used in the end.
+The [notes](../notes/LITERATURE_NOTES.md) explain how the sources inform the comparison. Each key matches an entry in [references.bib](../references.bib).
 
-| Paper | PDF / article | Why I selected it |
+| Source | Access | Use in the thesis |
 |---|---|---|
-| Khraisat et al. (2019) – *Survey of intrusion detection systems: techniques, datasets and challenges* | [PDF](https://cybersecurity.springeropen.com/counter/pdf/10.1186/s42400-019-0038-7.pdf) | General introduction to intrusion detection |
-| Ring et al. (2019) – *A survey of network-based intrusion detection data sets* | [Preprint PDF](https://arxiv.org/pdf/1903.02460) | Choosing and comparing intrusion detection datasets |
-| Sharafaldin et al. (2018) – *Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization* | [PDF](https://www.scitepress.org/papers/2018/66398/66398.pdf) | Original paper describing the CICIDS2017 dataset |
-| Sommer and Paxson (2010) – *Outside the Closed World: On Using Machine Learning for Network Intrusion Detection* | [Author's PDF](https://www.icir.org/robin/papers/oakland10-ml.pdf) | Problems with evaluating intrusion detection models |
-| Sahingoz et al. (2019) – *Machine learning based phishing detection from URLs* | [Article](https://doi.org/10.1016/j.eswa.2018.09.029) | Example of phishing URL classification using machine learning |
-| Safi and Singh (2023) – *A systematic literature review on phishing website detection techniques* | [Open-access article](https://doi.org/10.1016/j.jksuci.2023.01.004) · [PDF](https://www.researchgate.net/profile/Satwinder-Singh-10/publication/367062510_A_Systematic_Literature_Review_on_Phishing_Website_Detection_Techniques/links/661fdc3c66ba7e2359e5eabf/A-Systematic-Literature-Review-on-Phishing-Website-Detection-Techniques.pdf) | Overview of different phishing detection methods |
-| Albshaier et al. (2024) – *Earlier Decision on Detection of Ransomware Identification: A Comprehensive Systematic Literature Review* | [PDF](https://www.mdpi.com/2078-2489/15/8/484/pdf) | Ransomware detection techniques and early warning |
-| Cen et al. (2024) – *Ransomware early detection: A survey* | [Article](https://doi.org/10.1016/j.comnet.2023.110138) | Other approaches to detecting ransomware early |
+| Austin, Holmgreen and Williams (2013). A comparison of the efficiency and effectiveness of vulnerability discovery techniques | [Article](https://doi.org/10.1016/j.infsof.2012.11.007) | Distinguish effort, confirmed findings and overlap |
+| Qadir et al. (2025). Comparative evaluation of approaches & tools for effective security testing of Web applications | [Open text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12190248/) | Compare tools by category and method |
+| Zhang et al. (2026). Extracting Database Access-Control Policies from Web Applications | [USENIX paper and PDF](https://www.usenix.org/conference/osdi26/presentation/zhang-wen) | Explain the difference between implemented and intended policy |
+| Saltzer and Schroeder (1975). The Protection of Information in Computer Systems | [MIT full text](https://web.mit.edu/Saltzer/www/publications/protection/) | Define least privilege and complete mediation |
+| Hu, Kuhn and Yaga (2017). Verification and Test Methods for Access Control Policies/Models | [PDF](pdfs/NIST.SP.800-192.pdf) and [NIST record](https://csrc.nist.gov/pubs/sp/800/192/final) | Establish how to review the reference policy |
+| OWASP (2025). A01 Broken Access Control | [Official category](https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/) | Define scope and exclusions |
+| OWASP (2025). Application Security Verification Standard 5.0.0, V8 Authorization | [Standard and downloads](https://owasp.org/www-project-application-security-verification-standard/) | Classify findings against a fixed requirement version |
+| Saito and Rehmsmeier (2015). The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets | [PDF](pdfs/Saito-Rehmsmeier-2015.pdf) and [PLOS ONE article](https://doi.org/10.1371/journal.pone.0118432) | Define precision and recall and interpret class balance |
 
-The first four papers relate to network intrusion detection, the next two to phishing, and the last two to ransomware. The two Elsevier articles linked only as "Article" may need university access to download the PDF.
-
-Complete citation information for these eight sources is in [references.bib](../references.bib). The notes are in [LITERATURE_NOTES.md](../notes/LITERATURE_NOTES.md).
+The two [local copies](pdfs/README.md) retain their original publication notices. Other entries link to publication sites.

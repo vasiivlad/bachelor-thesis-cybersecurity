@@ -1,9 +1,17 @@
-# Bachelor's thesis – literature review
+# Automated vs. Manual Detection of Access Control Vulnerabilities in Web Applications
 
-I haven't decided on the exact thesis topic yet, but I would like to work on something related to cybersecurity. For now, I'm looking at three areas: network intrusion detection, phishing detection and ransomware detection.
+How effectively do existing automated penetration testing tools detect broken access control compared with manual penetration testing? The second goal is to develop an application that helps reviewers recognise findings one method may miss.
 
-The papers I've found so far are in [literature/SOURCES.md](literature/SOURCES.md). I added links to the PDFs where available, short notes about how I could use each paper in [notes/LITERATURE_NOTES.md](notes/LITERATURE_NOTES.md), and the bibliographic information in [references.bib](references.bib).
+## Literature survey
 
-At the moment, network intrusion detection looks like a possible direction because I could use an existing dataset and compare a few detection methods. Phishing detection is another idea I find interesting. I still need to discuss the scope with my coordinator.
+The [collection of eight sources](literature/SOURCES.md) includes research papers, standards and their publication links. The [literature notes](notes/LITERATURE_NOTES.md) explain what each source contributes and where the evidence falls short. The [BibTeX bibliography](references.bib) covers all eight sources.
 
-These are my initial sources and notes, so the literature review is still in progress.
+The studies distinguish finding more issues from finding them faster. An automated report and a manual report may also have the same number of confirmed findings but identify different cases. This makes overlap a central part of the comparison.
+
+## Proposed study
+
+Compare anonymised results from both methods on the same set of cases. Use an independently reviewed reference for the expected decisions. Report coverage and false alarms separately. The proposed application would reconcile the reports, highlight disagreements and record the reviewer’s decision. A separate comparison with and without this assistance would measure its value.
+
+The [study design](notes/STUDY_DESIGN.md) includes an illustrative example. The example uses fictional labels. The empirical comparison remains open.
+
+The [initial survey](archive/initial-survey/README.md) preserves the earlier exploration of other cybersecurity topics. It has a separate bibliography.
