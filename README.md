@@ -1,17 +1,23 @@
 # Automated vs. Manual Detection of Access Control Vulnerabilities in Web Applications
 
-How effectively do existing automated penetration testing tools detect broken access control compared with manual penetration testing? The second goal is to develop an application that helps reviewers recognise findings one method may miss.
+**Literature survey · 18 December 2026**
 
-## Literature survey
+How many confirmed access control issues do automated and manual reports identify in the same web applications, and how much do their findings overlap? When the reports differ, can a reviewer make a better decision if the evidence for each case appears together?
 
-The [collection of eight sources](literature/SOURCES.md) includes research papers, standards and their publication links. The [literature notes](notes/LITERATURE_NOTES.md) explain what each source contributes and where the evidence falls short. The [BibTeX bibliography](references.bib) covers all eight sources.
+## What earlier research changes
 
-The studies distinguish finding more issues from finding them faster. An automated report and a manual report may also have the same number of confirmed findings but identify different cases. This makes overlap a central part of the comparison.
+Elder et al. already compared manual and automated approaches and published a breakdown for broken access control. Jaferian et al. and Baumer et al. studied how interfaces affect permission reviews. Both studies give reasons to measure speed and correctness separately.
 
-## Proposed study
+The proposed contribution is a small study of **how people judge disagreements between two existing reports**. Reviewers would see the same policy and evidence in separate reports or in a single view organised by case. A correct decision must agree with an independent assessment of the policy. Faster review alone would be a different result.
 
-Compare anonymised results from both methods on the same set of cases. Use an independently reviewed reference for the expected decisions. Report coverage and false alarms separately. The proposed application would reconcile the reports, highlight disagreements and record the reviewer’s decision. A separate comparison with and without this assistance would measure its value.
+## Reading guide
 
-The [study design](notes/STUDY_DESIGN.md) includes an illustrative example. The example uses fictional labels. The empirical comparison remains open.
+- [Research gap and closest studies](notes/RESEARCH_GAP.md) compares the questions already answered with the proposed contribution.
+- [Source collection](literature/SOURCES.md) links to 16 works, including [five full PDFs](literature/pdfs/README.md).
+- [Literature notes](notes/LITERATURE_NOTES.md) explain the evidence, its limitations and how each source informs the thesis.
+- [BibTeX bibliography](references.bib) contains one entry per work.
+- [Study design](notes/STUDY_DESIGN.md) includes a fictional example and the limits of the proposed evaluation.
 
-The [initial survey](archive/initial-survey/README.md) preserves the earlier exploration of other cybersecurity topics. It has a separate bibliography.
+The review application and empirical comparison are proposals. No participant results or performance claims are reported here. The availability of suitable anonymised records still needs confirmation.
+
+[Earlier topic exploration](archive/initial-survey/README.md) is archived separately and excluded from the 16 works.
